@@ -1,6 +1,6 @@
-# 💫 About Me
+# Hi, I'm Mohamed Shal 👋 
 
-Hi, I'm Mohamed Shal 👋  
+
 A Computer and Communication Engineering student at the Faculty of Engineering, University of Alexandria (Expected 2027).
 
 I am a software developer passionate about building efficient, scalable, and well-structured applications. My experience spans backend development, system design, and full-stack fundamentals, with a strong focus on writing clean, maintainable code and understanding systems at a deeper level.
