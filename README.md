@@ -1,14 +1,15 @@
-# Hi, I'm Mohamed Shal 👋 
+# Hi, I'm Mohamed Shal 👋
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Developer;Aspiring+DevOps+Engineer;Computer+%26+Communication+Engineering+Student" />
 </p>
 
+**Computer & Communication Engineering Student @ Alexandria University**
+*Expected Graduation: 2027*
 
-A Computer and Communication Engineering student at the Faculty of Engineering, University of Alexandria (Expected 2027).
+Software developer focused on **backend development, system design, and scalable applications**. I enjoy building clean, maintainable systems and understanding how they work under the hood.
 
-I am a software developer passionate about building efficient, scalable, and well-structured applications. My experience spans backend development, system design, and full-stack fundamentals, with a strong focus on writing clean, maintainable code and understanding systems at a deeper level.
-
-I enjoy solving real-world problems through software, continuously improving my skills, and exploring new technologies—especially in backend development, system architecture, and emerging fields like cybersecurity.
+Currently, I'm expanding my skills in **backend engineering, DevOps, system architecture, and cybersecurity**, while continuously working on real-world projects and learning new technologies.
 
 ---
 
