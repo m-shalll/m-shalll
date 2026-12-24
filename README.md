@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=700&lines=Mohamed+Shal;Backend+Developer;Aspiring+DevOps+Engineer;Computer+%26+Communication+Engineering+Student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=700&lines=Mohamed+Shal;Backend+Developer+/+DevOps+Engineer;Computer+%26+Communication+Engineering+Student" />
 </p>
 
 Hi I am Mohamed Shal, a software developer focused on **backend development, system design, and scalable applications**. I enjoy building clean, maintainable systems and understanding how they work under the hood.
